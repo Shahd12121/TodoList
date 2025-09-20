@@ -1,0 +1,19 @@
+.todo-list {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.task-item {
+  background-color: #eaf6ff;
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  background-color: #d0eaff;
+  transform: scale(1.01);
+}
+
+input::placeholder {
+  color: #aab7c4;
+}
